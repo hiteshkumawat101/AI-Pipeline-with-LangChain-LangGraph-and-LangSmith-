@@ -1,0 +1,26 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-8.4.1, pluggy-1.6.0 -- D:\Hitesh Kumawat\OneDrive - Decimal Point Analytics Pvt. Ltd\Desktop\Assignm\MLassignment\ML Assign\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Hitesh Kumawat\OneDrive - Decimal Point Analytics Pvt. Ltd\Desktop\Assignm\MLassignment\ML Assign
+plugins: anyio-4.10.0, langsmith-0.4.14, mock-3.14.1
+collecting ... collected 17 items
+
+test_ai_pipeline.py::TestWeatherService::test_get_current_weather_success PASSED [  5%]
+test_ai_pipeline.py::TestWeatherService::test_get_current_weather_api_error PASSED [ 11%]
+test_ai_pipeline.py::TestPDFProcessor::test_chunk_text PASSED            [ 17%]
+test_ai_pipeline.py::TestPDFProcessor::test_get_document_summary PASSED  [ 23%]
+test_ai_pipeline.py::TestLLMService::test_generate_response PASSED       [ 29%]
+test_ai_pipeline.py::TestLLMService::test_answer_question_with_context PASSED [ 35%]
+test_ai_pipeline.py::TestLLMService::test_evaluate_response_success PASSED [ 41%]
+test_ai_pipeline.py::TestLLMService::test_evaluate_response_langsmith_not_available PASSED [ 47%]
+test_ai_pipeline.py::TestLLMService::test_evaluate_response_no_api_key PASSED [ 52%]
+test_ai_pipeline.py::TestLLMService::test_get_langsmith_status PASSED    [ 58%]
+test_ai_pipeline.py::TestVectorStore::test_add_documents PASSED          [ 64%]
+test_ai_pipeline.py::TestVectorStore::test_search_similar PASSED         [ 70%]
+test_ai_pipeline.py::TestAIPipeline::test_pipeline_initialization PASSED [ 76%]
+test_ai_pipeline.py::TestAIPipeline::test_process_query_weather PASSED   [ 82%]
+test_ai_pipeline.py::TestAIPipeline::test_process_query_document PASSED  [ 88%]
+test_ai_pipeline.py::TestConfig::test_config_validation_missing_keys PASSED [ 94%]
+test_ai_pipeline.py::TestConfig::test_config_validation_success PASSED   [100%]
+
+============================= 17 passed in 6.99s ==============================
