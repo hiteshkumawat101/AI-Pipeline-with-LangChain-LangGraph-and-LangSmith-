@@ -279,9 +279,6 @@ docker run -p 8501:8501 ai-pipeline
 4. Add tests for new functionality
 5. Submit a pull request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🙏 Acknowledgments
 
@@ -292,13 +289,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - [OpenAI](https://openai.com/) for language models
 - [OpenWeatherMap](https://openweathermap.org/) for weather data
 
-## 📞 Support
 
-For questions or issues:
-1. Check the documentation
-2. Review existing issues
-3. Create a new issue with detailed information
-
----
-
-**Note**: This is a demonstration project showcasing AI pipeline integration. For production use, ensure proper error handling, security measures, and scalability considerations.
